@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 40px;
+    max-width: 800px;
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #000000;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 14px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-weight: 500;
+    background: #ffffff;
+    color: #000000;
+}
+
+button:hover {
+    border-color: #2196F3;
+    background: #f5f5f5;
+}
+
+#recordBtn.recording {
+    background: #2196F3;
+    color: #ffffff;
+    border-color: #2196F3;
+}
+
+.status {
+    text-align: center;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: #666666;
+    min-height: 18px;
+}
+
+.status.active {
+    color: #2196F3;
+}
+
+.status.error {
+    color: #000000;
+}
+
+#transcription {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 16px;
+    min-height: 200px;
+    max-height: 400px;
+    overflow-y: auto;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #000000;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+#transcription:empty::before {
+    content: "Текст появится здесь...";
+    color: #999999;
+}
+
+.loader {
+    display: none;
+    text-align: center;
+    margin: 16px 0;
+}
+
+.loader.active {
+    display: block;
+}
+
+.spinner {
+    border: 3px solid #f0f0f0;
+    border-top: 3px solid #2196F3;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.info {
+    background: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    padding: 12px 16px;
+    margin-top: 16px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #666666;
+    text-align: center;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Транскрибация речи</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Транскрибация речи</h1>
+        
+        <div class="controls">
+            <button id="recordBtn">Начать запись</button>
+            <button id="clearBtn">Очистить</button>
+        </div>
+
+        <div class="status" id="status"></div>
+        
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <p>Обработка...</p>
+        </div>
+
+        <div id="transcription"></div>
+
+        <div class="info">
+            Нажмите "Начать запись" и говорите в микрофон. Текст будет появляться каждые 5 секунд.
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
